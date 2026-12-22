@@ -106,3 +106,14 @@ These values are illustrative software thresholds, not universal drone operating
 **Vaheed Ashraf**
 
 A self-learning project exploring Python, telemetry monitoring, rule-based fault detection and drone flight-safety concepts.
+
+## Screenshots
+
+### Normal flight monitoring
+![Normal flight dashboard](screenshots/01-normal-flight.png)
+
+### Multiple fault detection
+![Multiple faults dashboard](screenshots/02-multiple-faults.png)
+
+### Automated test results
+![Unit test results](screenshots/03-unit-tests.png)
